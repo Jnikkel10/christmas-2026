@@ -48,6 +48,7 @@ html, body {
   display: flex; align-items: center; justify-content: center;
   overflow: hidden;
 }
+#video-slot { width: 100%; height: 100%; }
 #santa {
   width: 100%; height: 100%; display: block;
   object-fit: contain; background: #000; cursor: pointer;
