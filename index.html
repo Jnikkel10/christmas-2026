@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fef5eb">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Nikkel Christmas 2026</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main id="experience" aria-label="Nikkel Christmas 2026">
+    <section id="artwork" aria-label="Christmas artwork">
+      <div id="poster">
+        <img class="poster-image" src="artwork.png" alt="Nikkel Christmas 2026. Five storybook scenes of Remi and Santa baking cookies, reading a book, playing in a ball pit, meeting a reindeer, and sharing a Christmas present." draggable="false">
+        <button id="gift" type="button" aria-label="Open Remi’s Christmas present and play Santa’s special message" autofocus>
+          <img src="present.png" alt="" draggable="false">
+        </button>
+      </div>
+    </section>
+    <section id="player" aria-label="Santa’s special Christmas message" hidden>
+      <video id="santa" preload="auto" playsinline aria-label="Santa’s personalized Christmas video">
+        <source src="santa.mp4" type="video/mp4">
+      </video>
+      <div id="paused" class="player-panel" hidden>
+        <button id="resume" class="player-button" type="button">Continue video</button>
+        <button id="returnPaused" class="secondary-button" type="button">Return to artwork</button>
+      </div>
+      <div id="problem" class="player-panel" role="alert" hidden>
+        <p>The video couldn't start.</p>
+        <button id="retry" class="player-button" type="button">Try again</button>
+        <button id="returnProblem" class="secondary-button" type="button">Return to artwork</button>
+      </div>
+      <p id="loading" class="loading" role="status" hidden>Opening your present…</p>
+    </section>
+  </main>
+</body>
+</html>
